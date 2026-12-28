@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edison Muñoz · Desarrollador full stack e infraestructura</title>
+<meta name="description" content="Edison Muñoz construye sistemas empresariales completos y los mantiene en producción. Prueba a romper su despliegue y mira cómo se recupera.">
+<meta name="theme-color" content="#080713">
+<meta property="og:title" content="Edison Muñoz, desarrollador full stack">
+<meta property="og:description" content="Construyo sistemas empresariales completos y respondo por ellos en producción. Rompe mi despliegue y mira cómo se recupera.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<canvas id="luz" aria-hidden="true"></canvas>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="barra vidrio">
+  <a class="marca" href="#contenido"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="m1" gradientUnits="userSpaceOnUse" x1="18" y1="0" x2="56" y2="0"><stop stop-color="#3f8df0"/><stop offset="1" stop-color="#54dcf7"/></linearGradient><linearGradient id="m2" gradientUnits="userSpaceOnUse" x1="8" y1="8" x2="34" y2="32"><stop stop-color="#5fc4ff"/><stop offset="1" stop-color="#6a5cf2"/></linearGradient><linearGradient id="m3" gradientUnits="userSpaceOnUse" x1="34" y1="32" x2="8" y2="56"><stop stop-color="#8f55ee"/><stop offset="1" stop-color="#c44fe0"/></linearGradient><linearGradient id="m4" gradientUnits="userSpaceOnUse" x1="18" y1="0" x2="56" y2="0"><stop stop-color="#b047dc"/><stop offset="1" stop-color="#ff72c0"/></linearGradient><linearGradient id="m5" gradientUnits="userSpaceOnUse" x1="38" y1="0" x2="56" y2="0"><stop stop-color="#cfc6ff"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><g id="logo" stroke-width="1.2" stroke-linejoin="round"><path fill="url(#m1)" stroke="url(#m1)" d="M12.5 8.6H56L49.5 17.6H24Z"/><path fill="url(#m2)" stroke="url(#m2)" d="M8.6 9.6L33 31.4H22.5L8.6 19Z"/><path fill="url(#m3)" stroke="url(#m3)" d="M8.6 54.4L33 32.6H22.5L8.6 45Z"/><path fill="url(#m4)" stroke="url(#m4)" d="M12.5 55.4H56L49.5 46.4H24Z"/><path fill="url(#m5)" stroke="url(#m5)" d="M39 32L46 26.8L53 32L46 37.2Z"/></g></svg><span>Edison Muñoz</span></a>
+  <nav aria-label="Principal">
+    <a class="opcional" href="#proyectos">Proyectos</a>
+    <a class="opcional" href="#tecnologias">Tecnologías</a>
+    <a class="opcional" href="#trayectoria">Trayectoria</a>
+    <a href="#contacto">Contacto</a>
+    <a class="cv" href="cv/CV_Edison_Munoz.pdf" download><span>Descargar </span>CV</a>
+  </nav>
+</header>
+
+<main id="contenido">
+<section class="portada" aria-labelledby="titulo">
+  <div class="nombre">
+    <h1 id="titulo">Edison Muñoz</h1>
+    <p class="rol">Desarrollador full stack e infraestructura</p>
+  </div>
+  <div class="perfil">
+  <div class="retrato vidrio" id="retrato"><img id="foto" src="foto.webp" alt="Retrato de Edison Muñoz" width="960" height="1200"></div>
+    <ul class="redes">
+      <li><a href="https://wa.me/593980594828?text=Hola%20Edison%2C%20vi%20tu%20portafolio" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a></li>
+      <li><a href="https://www.linkedin.com/in/edison-954095176" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
+      <li><a href="mailto:javicho16_mu@hotmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18a2 2 0 0 1 2 2v.6L12 13.4 1 6.6V6a2 2 0 0 1 2-2Zm20 4.9V18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8.9l11 6.8 11-6.8Z"/></svg>Email</a></li>
+    </ul>
+  </div>
+  <div class="datos">
+    <p>Construyo sistemas empresariales completos, desde la base de datos hasta la pantalla, y respondo por ellos en producción.</p>
+    <dl>
+      <div><dt>Ahora</dt><dd>Full stack en TipTop Travel y proyectos propios como freelance</dd></div>
+      <div><dt>Experiencia</dt><dd>Más de 8 años en tecnología, más de 3 creando software empresarial</dd></div>
+      <div><dt>Trabajo con</dt><dd>TypeScript, Node.js, React, PostgreSQL, Docker y Linux</dd></div>
+      <div><dt>Ubicación</dt><dd>Quito, Ecuador</dd></div>
+    </dl>
+    <p class="llamadas"><a class="cv" href="#prueba">Rompe mi despliegue</a> <a class="cv suave" href="#proyectos">Ver proyectos</a></p>
+  </div>
+  <canvas id="cristal" aria-hidden="true"></canvas>
+</section>
+
+<section class="prueba" id="prueba" aria-labelledby="t-prueba">
+  <h2 id="t-prueba">Rómpelo tú mismo</h2>
+  <p class="entrada">Así publico una versión nueva. Elige qué falla y mira qué hace el servidor.</p>
+
+  <div class="ensayo vidrio" id="ensayo" data-escena="listo">
+    <form class="controles" id="controles">
+      <fieldset>
+        <legend>¿Qué quieres romper?</legend>
+        <label><input type="radio" name="fallo" value="arranque" checked><span>La app no arranca</span></label>
+        <label><input type="radio" name="fallo" value="respaldo"><span>Falla el respaldo</span></label>
+        <label><input type="radio" name="fallo" value="s3"><span>S3 está caído</span></label>
+        <label><input type="radio" name="fallo" value="nada"><span>Nada</span></label>
+      </fieldset>
+      <div class="acciones">
+        <button type="submit" id="publicar">Publicar v2</button>
+        <button type="button" id="reintentar" hidden>Reintentar</button>
+      </div>
+    </form>
+
+    <div class="pista" aria-hidden="true">
+      <div class="estaciones"><span>Publicada</span><span>Respaldo</span><span>Producción</span><span>Guardada</span></div>
+      <div class="barrera"></div>
+      <div class="bloque anterior" id="anterior"><b>v1</b></div>
+      <div class="bloque nueva" id="nueva"><b>v2</b></div>
+      <div class="suelo"></div>
+    </div>
+
+    <div class="lectura">
+      <p class="servicio"><span>Servicio</span> <strong id="servicio">v1 en marcha</strong></p>
+      <ol id="registro" role="log" aria-label="Registro del despliegue" tabindex="0"><li class="vacio">El registro del servidor aparecerá aquí.</li></ol>
+    </div>
+    <noscript>
+      <style>.controles, .pista, .lectura { display: none; }</style>
+      <p>La simulación necesita JavaScript. En resumen: si la versión nueva no arranca, el servidor vuelve a la anterior y la rechaza. Si falla el respaldo, no despliega. Si S3 está caído, conserva la copia local, avisa y continúa.</p>
+    </noscript>
+  </div>
+  <p class="nota">Es una simulación: toma las mismas decisiones que el script que uso en LIA y Vectura, con la espera de 120 segundos acelerada. El límite es real: el servicio se interrumpe mientras la versión nueva arranca.</p>
+</section>
+
+<section class="proyectos" id="proyectos" aria-labelledby="t-proyectos">
+  <div class="pantalla">
+  <h2 id="t-proyectos">Cinco sistemas y la decisión que sostiene a cada uno</h2>
+  <p class="entrada">El código es privado porque pertenece a empresas. Cuento el problema, lo que decidí y lo que resultó, sin datos de clientes.</p>
+
+  <article class="vidrio" id="reservas">
+    <figure class="f-paridad">
+      <div class="lados"><span>Sistema anterior</span><span>Sistema nuevo</span></div>
+      <p class="cifra" id="cifra">57.074</p>
+      <figcaption>casos de tarifas calculados en los dos sistemas, con el mismo resultado. Aparte quedaron 126 comisiones históricas, que pueden diferir porque la agencia o la reserva cambiaron después.</figcaption>
+    </figure>
+    <div class="caso">
+      <h3>Reservas de cruceros</h3>
+      <p class="ficha">TypeScript, React, Express, Prisma, PostgreSQL. Para TipTop Travel. Desarrollo completo. Publicado por versiones.</p>
+      <dl>
+        <dt>Problema</dt><dd>El sistema anterior guardaba años de reglas de tarifas dentro de la base de datos. Reescribirlo mal significaba cobrar mal.</dd>
+        <dt>Decisión</dt><dd>Avanzar por fases y no confiar en la lectura del código: cada tarifa nueva se compara automáticamente con la rutina original.</dd>
+        <dt>Resultado</dt><dd>Tarifas verificadas y 48 tablas migradas de MySQL a PostgreSQL en una sola transacción. Las filas sin padre se apartan completas, no se borran.</dd>
+      </dl>
+    </div>
+  </article>
+
+  </div>
+  <div class="pantalla">
+  <article class="vidrio" id="crm">
+    <figure class="f-chat">
+      <p class="visita">Hola, ¿tienen cupo en marzo?</p>
+      <p class="asistente"><span>Asistente virtual</span>Consulto la disponibilidad en el sistema de reservas.</p>
+      <p class="relevo">Una vendedora toma la conversación</p>
+      <p class="persona"><span>Ventas</span>Hola, sigo yo con tu reserva.</p>
+      <figcaption>Conversación de ejemplo. Cuando entra una persona, el asistente deja de escribir.</figcaption>
+    </figure>
+    <div class="caso">
+      <h3>Sitio web, CRM y chat</h3>
+      <p class="ficha">Next.js, Express, PostgreSQL, Socket.IO, API de Claude. Para TipTop Travel. Desarrollo completo. Publicado por versiones.</p>
+      <dl>
+        <dt>Problema</dt><dd>El sitio, los prospectos y el chat de la empresa tenían que funcionar como un solo sistema.</dd>
+        <dt>Decisión</dt><dd>Un asistente con IA que responde solo cuando nadie atiende, con permiso de lectura y sin prometer precios que el sistema de reservas no confirme.</dd>
+        <dt>Resultado</dt><dd>Contenido administrable, prospectos y conversaciones en un mismo panel. Si el asistente se apaga, el chat sigue funcionando con personas.</dd>
+      </dl>
+    </div>
+  </article>
+
+  </div>
+  <div class="pantalla">
+  <article class="vidrio" id="vectura">
+    <figure class="f-puente">
+      <ol><li>Portal logístico</li><li class="fuera">Servicios web intermedios</li><li>ERP de la empresa</li></ol>
+      <figcaption>Quité la capa intermedia: el portal consulta el ERP directamente por ODBC.</figcaption>
+    </figure>
+    <div class="caso">
+      <h3>Vectura, logística de transporte</h3>
+      <p class="ficha">React, Express, MySQL, SQL Anywhere, Docker. Desarrollo principal. Publicado por versiones.</p>
+      <dl>
+        <dt>Problema</dt><dd>Un portal en uso dependía de servicios web ajenos para leer y escribir en el ERP de la empresa.</dd>
+        <dt>Decisión</dt><dd>Reescribirlo un dominio a la vez y capturar primero el contrato de cada servicio, para comprobar que el reemplazo respondía igual.</dd>
+        <dt>Resultado</dt><dd>Órdenes, flota, inspecciones, guías, facturación electrónica y anticipos en un solo sistema, con manual de usuario por perfil.</dd>
+      </dl>
+    </div>
+  </article>
+
+  </div>
+  <div class="pantalla">
+  <article class="vidrio" id="matriculas">
+    <figure class="f-aislar">
+      <table>
+        <caption>Consulta hecha desde el colegio A, sin filtro</caption>
+        <tr><td>Colegio A</td><td>Matrícula</td></tr>
+        <tr class="oculta"><td>Colegio B</td><td>Bloqueada</td></tr>
+        <tr><td>Colegio A</td><td>Contrato</td></tr>
+        <tr class="oculta"><td>Colegio C</td><td>Bloqueada</td></tr>
+      </table>
+      <figcaption>Aunque el código olvide filtrar, la base de datos no entrega filas de otro colegio.</figcaption>
+    </figure>
+    <div class="caso">
+      <h3>Matrículas y LIA, educación</h3>
+      <p class="ficha">React, Express, PostgreSQL con Row Level Security, Docker. Desarrollo completo. Publicado por versiones.</p>
+      <dl>
+        <dt>Problema</dt><dd>Colegios y academias necesitaban inscribir, firmar contratos y cobrar en línea, cada uno con su dominio y su marca.</dd>
+        <dt>Decisión</dt><dd>Una sola plataforma para todos, con el aislamiento dentro de la base de datos y no en la buena memoria del programador.</dd>
+        <dt>Resultado</dt><dd>Dos productos a partir del mismo código: colegios con firma en pantalla e historial por año, y academias con mensualidades y factura electrónica.</dd>
+      </dl>
+    </div>
+  </article>
+
+  </div>
+  <div class="pantalla">
+  <article class="vidrio" id="qr">
+    <figure class="f-cuenta">
+      <table>
+        <caption>Mesa de ejemplo</caption>
+        <tr><td>Ceviche, 1 de 2</td><td>Ana, pagado</td></tr>
+        <tr><td>Ceviche, 2 de 2</td><td>Luis, en curso</td></tr>
+        <tr><td>Jugo</td><td>Sin elegir</td></tr>
+      </table>
+      <figcaption>Un plato apartado por un pago vigente no se puede cobrar dos veces.</figcaption>
+    </figure>
+    <div class="caso">
+      <h3>Pedidos por QR en restaurantes</h3>
+      <p class="ficha">NestJS, Next.js, Drizzle, Redis, PostgreSQL. Desarrollo principal. En desarrollo, con ambiente de prueba.</p>
+      <dl>
+        <dt>Problema</dt><dd>Varias personas de una mesa quieren pedir y pagar su parte desde el celular, al mismo tiempo y sin instalar nada.</dd>
+        <dt>Decisión</dt><dd>El servidor calcula cada monto y aparta lo que alguien está pagando. Si el pago vence, lo libera.</dd>
+        <dt>Resultado</dt><dd>Menú, cocina, caja y división de cuenta con cada restaurante aislado. Las decisiones técnicas quedan escritas en 12 registros.</dd>
+      </dl>
+    </div>
+  </article>
+  </div>
+
+  <h3 class="tambien">También construí</h3>
+  <ul class="breves">
+    <li id="whatsapp"><strong>WhatsApp con Odoo</strong> Registra prospectos, sigue sus etapas y reabre conversaciones de forma programada. NestJS.</li>
+    <li id="interno"><strong>Sistema interno de gestión</strong> Reescritura del sistema de talento humano y operaciones de TipTop Travel.</li>
+    <li id="eva"><strong>EVA, finanzas personales</strong> Aplicación instalable con facturación electrónica. La desarrollo en equipo.</li>
+    <li id="modulix"><strong>Modulix, seguridad laboral</strong> Encuestas y capacitaciones con evaluación, firma y registro de asistencia por QR.</li>
+  </ul>
+</section>
+
+<section class="tecnologias" id="tecnologias" aria-labelledby="t-tecnologias">
+  <h2 id="t-tecnologias">Con qué trabajo y dónde lo usé</h2>
+  <div class="tabla vidrio">
+    <div><h3>Interfaces</h3><p>React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Tailwind CSS, Ant Design</p><p class="donde"><a href="#crm">Sitio y CRM</a> <a href="#reservas">Reservas</a> <a href="#qr">QR</a></p></div>
+    <div><h3>Servidor</h3><p>Node.js, NestJS, Express, APIs REST, Socket.IO, colas con BullMQ y pg-boss</p><p class="donde"><a href="#qr">QR</a> <a href="#whatsapp">WhatsApp</a> <a href="#crm">Sitio y CRM</a></p></div>
+    <div><h3>Datos</h3><p>PostgreSQL, MySQL, SQL Anywhere, Redis, Prisma, Drizzle, Sequelize, migraciones</p><p class="donde"><a href="#reservas">Reservas</a> <a href="#matriculas">Matrículas</a> <a href="#vectura">Vectura</a></p></div>
+    <div><h3>Infraestructura</h3><p>Linux, Docker, Nginx, AWS, GitHub Actions, systemd, PM2, SSL, respaldos en S3</p><p class="donde"><a href="#ensayo">Simulación</a> <a href="#vectura">Vectura</a> <a href="#matriculas">LIA</a></p></div>
+    <div><h3>Seguridad</h3><p>Row Level Security, roles y permisos, cifrado de credenciales, análisis con Trivy y CodeQL</p><p class="donde"><a href="#matriculas">Matrículas</a> <a href="#qr">QR</a> <a href="#eva">EVA</a></p></div>
+    <div><h3>Integraciones</h3><p>Odoo, WhatsApp, facturación electrónica del SRI, ERP por ODBC, API de Claude</p><p class="donde"><a href="#whatsapp">WhatsApp</a> <a href="#vectura">Vectura</a> <a href="#crm">Sitio y CRM</a></p></div>
+  </div>
+</section>
+
+<section class="modo" aria-labelledby="t-modo">
+  <h2 id="t-modo">Cómo trabajo con la gente</h2>
+  <ul>
+    <li><strong>Escucho antes de programar.</strong> Levanto los requerimientos con quien va a usar el sistema y escribo el diseño para que lo apruebe.</li>
+    <li><strong>He coordinado un equipo de soporte.</strong> Asignaba los casos, seguía su resolución y capacitaba a los usuarios.</li>
+    <li><strong>Dejo todo por escrito.</strong> Decisiones técnicas, guías de despliegue y manuales que otra persona puede seguir.</li>
+    <li><strong>Respondo por lo que publico.</strong> Diagnostico con los registros de producción y corrijo la causa, no el síntoma.</li>
+    <li><strong>Uso agentes de IA con criterio.</strong> Yo defino el diseño, los límites y las pruebas que el código debe pasar.</li>
+  </ul>
+</section>
+
+<section class="trayectoria" id="trayectoria" aria-labelledby="t-trayectoria">
+  <h2 id="t-trayectoria">Del soporte técnico a construir el sistema</h2>
+  <ol class="linea">
+    <li style="--meses:39"><time>2018 a 2021</time><h3>Rote Global</h3><p>IT Analyst &amp; Platform Specialist. Redes, equipos, plataformas y coordinación de agentes de soporte.</p></li>
+    <li style="--meses:20"><time>2021 a 2023</time><h3>Liceo Campoverde</h3><p>Platform Specialist. Plataformas institucionales, accesos y proveedores.</p></li>
+    <li style="--meses:44"><time>2023 a hoy</time><h3>TipTop Travel</h3><p>Full Stack Developer. Reservas, CRM, gestión interna, automatización y servidores. En paralelo, proyectos independientes.</p></li>
+  </ol>
+  <p class="estudios"><strong>Formación.</strong> Full Stack Web Development, Academlo, 2023. Tecnólogo en Análisis de Sistemas, Instituto Superior Universitario Compu Sur, 2020.</p>
+</section>
+
+<section class="contacto" id="contacto" aria-labelledby="t-contacto">
+  <div class="panel vidrio">
+  <svg class="logo-grande" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+  <h2 id="t-contacto">¿Tu equipo necesita a alguien que construya y también responda cuando algo falla?</h2>
+  <p><a href="mailto:javicho16_mu@hotmail.com">javicho16_mu@hotmail.com</a></p>
+  <p class="enlaces"><a href="https://www.linkedin.com/in/edison-954095176" rel="noopener">LinkedIn</a> <a href="cv/CV_Edison_Munoz.pdf" download>Descargar CV en PDF</a></p>
+  </div>
+</section>
+</main>
+<script src="simulacion.js"></script>
+<script src="luz.js"></script>
+<script src="cristal.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>
